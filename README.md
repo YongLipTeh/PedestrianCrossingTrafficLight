@@ -41,7 +41,7 @@ Using a simple logic analyzer at 200kHz and analyzed using pulseview, we can obs
 
 PulseView plot of the signal.
 </div>
-Even without any further analysis, we can see that the signal is mirror-symmetric near the middle (few lines), the lines are sparse near the edge and close together near the middle and eventually the signal is high most of the time (shown by the lack of lines near 900ms).
+Even without any further analysis, we can see that the signal is mirror-symmetric near the middle (few lines), the lines are sparse near the edge and close together as we move towards the middle. Eventually the signal is high most of the time (shown by the lack of lines near 900ms).
 
 ## Curve Fitting with Python
 Using the RC filter model for digital to analog conversion, we can do a time-average of the signal and observe how the duty cycle averages over time.
